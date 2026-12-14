@@ -1,1 +1,19 @@
 /* Add CSS Styling */
+.numberone, .numberthree, .numberfive{
+    background-color: rgb(219, 150, 150);
+    font-family:Verdana, "DejaVu Sans", sans-serif ;
+}
+#numbertwo{
+    color:blue;
+    font-size: 36px;
+}
+
+.numberone.numberthree{
+    font-size: 24px;
+}
+
+#numberfour{
+    background-color: rgb(113, 204, 101);
+    font-size: 24px;
+    font-weight: bold;
+}
